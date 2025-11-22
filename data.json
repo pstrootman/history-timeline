@@ -1,0 +1,1670 @@
+{
+  "events": [
+    {
+      "id": "b48d353c-dc7c-48a1-9f24-c26bff19bd43",
+      "title": "First Genus Homo Emerges",
+      "start": -2000000,
+      "end": null,
+      "description": "First example of early humanoids emerge in Africa.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6c8ce2bd-55e9-4d73-a08b-b9cfaa111f94",
+      "title": "Premodern Humans Migrate out of Africa",
+      "start": -1000000,
+      "end": -100000,
+      "description": "Prehumans move from Africa into West Asia and elsewhere.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6098e6be-deb6-4c8a-8422-6a67366c610a",
+      "title": "Paleolithic Era",
+      "start": -40000,
+      "end": -10000,
+      "description": "Paleolithic era lasts to about 10,000 when Mesolithic era begins.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "208876fe-4608-4658-ba79-3098c13fcf97",
+      "title": "Neolithic Era in Fertile Crescent",
+      "start": -7000,
+      "end": -4000,
+      "description": "Neolithic societies based on agriculture emerge in the Fertile Crescent, present-day Iraq and Syria.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "ece57862-e18b-4e10-88b8-d5e5a7015121",
+      "title": "Sumerian Civilization",
+      "start": -3500,
+      "end": -2000,
+      "description": "Sumerian civilization, with city-states and agriculture with irrigation systems, is established in the Fertile Crescent.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "9260114d-e00a-4ade-a0f5-40a57877c68f",
+      "title": "Cuneiform Writing",
+      "start": -3500,
+      "end": null,
+      "description": "The Sumerians, in present-day Iraq, are the first group to develop a written script called cuneiform.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "d08ab5f8-700b-405b-a427-218be2f15b60",
+      "title": "Egypt’s First Dynasty",
+      "start": -3050,
+      "end": -2890,
+      "description": "King Menes creates the first dynasty of Egypt and unites Egypt into a single kingdom.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "04626f47-a3bf-42a9-a428-838b2c691e75",
+      "title": "Great Pyramid Built",
+      "start": -2900,
+      "end": null,
+      "description": "The Great Pyramid of Khufu (Cheops) at Giza outside present-day Cairo is built.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "32b66679-da9b-4def-baa5-178a032cf6a4",
+      "title": "Indus Valley Civilization",
+      "start": -2900,
+      "end": -1500,
+      "description": "Civilization begins in the Indus Valley. Most of the peoples of the Harappan civilization live near Harappa or Mohenjo-Daro.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "4e368843-9da9-4577-8df6-2594d528ce68",
+      "title": "Egypt’s Fourth Dynasty",
+      "start": -2613,
+      "end": -2498,
+      "description": "The Fourth Dynasty is founded by the Pharaoh Sneferu.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "3581f3e2-2b24-4ce0-b5cd-7bc4aa246f7e",
+      "title": "Sargon of Akkad",
+      "start": -2334,
+      "end": -2279,
+      "description": "King of Sumer and Akkad. Inaugurated the Akkadian Empire.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "8e0e121e-efc9-403a-8959-c79212fd2671",
+      "title": "Xia Dynasty",
+      "start": -2205,
+      "end": -1766,
+      "description": "Founded by Emperor Yu, it is traditionally accepted as China’s first historic dynasty.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "b790e3e5-778a-4877-b0fc-ac98549453de",
+      "title": "Hammurabi's Reign",
+      "start": -1792,
+      "end": -1750,
+      "description": "Hammurabi extends the power of Babylon over all of Mesopotamia and develops the first codified law.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "5c936259-8b27-435a-97a8-ceebf2b82812",
+      "title": "Shang Dynasty",
+      "start": -1766,
+      "end": -1122,
+      "description": "The Shang dynasty rules a largely agricultural society in the Yellow River plain.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "2c836e9e-185c-4912-b282-1547d196ddff",
+      "title": "New Kingdom of Egypt",
+      "start": -1580,
+      "end": -1070,
+      "description": "The New Kingdom is established by the pharaoh Ahmose who forces the Hyksos out of the Nile Delta.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "1ce34e63-bee8-4e5c-aad5-a87a44c0442c",
+      "title": "Olmec Civilization",
+      "start": -1200,
+      "end": -400,
+      "description": "Olmec culture flourishes in Mesoamerica.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "5c6a9d1a-1247-4389-81fe-ac58f82da982",
+      "title": "Trojan War",
+      "start": -1184,
+      "end": null,
+      "description": "Legendary war where Greeks unite under Agamemnon and attack Troy in Asia Minor.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "c5effff5-7812-48ae-b791-975a2be92ee5",
+      "title": "Zhou Dynasty",
+      "start": -1122,
+      "end": -256,
+      "description": "King Wu defeats the Shang dynasty and establishes the Zhou dynasty in China.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "ba7c30ef-16f0-4b99-91c2-8a32a1aece7a",
+      "title": "Chavín Culture",
+      "start": -1050,
+      "end": -200,
+      "description": "Chavín civilization begins to extend over Peru.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "d55f9812-9c05-476b-9813-9a86d40f56e5",
+      "title": "Reign of King David",
+      "start": -1010,
+      "end": -970,
+      "description": "King David captures Jerusalem and makes it the capital of Israel.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "941b2996-e5ee-4979-aca5-0f5ca7150e18",
+      "title": "Reign of King Solomon",
+      "start": -970,
+      "end": -931,
+      "description": "King Solomon consolidates the kingdom of Israel and builds the First Temple.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "ff859a70-8cf2-4630-887b-8312dacc26e4",
+      "title": "Rome Founded",
+      "start": -753,
+      "end": null,
+      "description": "Tradition has it that Rome was founded by Romulus.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "c03bcbe2-c2c9-4d29-8e31-46988eac55f7",
+      "title": "Chaldean Empire",
+      "start": -626,
+      "end": -539,
+      "description": "The Chaldeans take control of Babylon and establish a new dynasty under Nabopolassar.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "cd3b61b5-ba47-4f3e-b983-8e3c764a562d",
+      "title": "Life of Siddhartha Gautama (Buddha)",
+      "start": -566,
+      "end": -486,
+      "description": "Prince Siddhartha founds Buddhism.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6978a287-a254-472a-bb8e-073ed7d07cf1",
+      "title": "Roman Republic",
+      "start": -509,
+      "end": -27,
+      "description": "The Roman Republic is founded after the expulsion of the kings.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "33b7886c-0deb-4cb0-8b09-5e4f2368bf6a",
+      "title": "Athenian Democracy Established",
+      "start": -508,
+      "end": null,
+      "description": "Cleisthenes enacts fundamental reforms that become the basis of the golden age of Athens.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "a96adadf-d061-4a72-8a48-5707af063084",
+      "title": "Battle of Marathon",
+      "start": -490,
+      "end": null,
+      "description": "The army of Athens and its allies defeat the Persians.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "8fafc8af-9d5d-448e-a29d-3cd5b00bc869",
+      "title": "Age of Pericles",
+      "start": -461,
+      "end": -429,
+      "description": "Period of expanding democracy at home and imperialism abroad in Athens.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "4d3aa429-133c-44d4-867b-416824d923f3",
+      "title": "Peloponnesian War",
+      "start": -431,
+      "end": -404,
+      "description": "Athens and Sparta engage in warfare. The war ends with a Spartan victory.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "04673f59-8d25-49c1-afd5-fe09149b487d",
+      "title": "Life of Aristotle",
+      "start": -384,
+      "end": -322,
+      "description": "Greek philosopher and scientist, student of Plato and tutor to Alexander the Great.",
+      "themeIds": [
+        "t2",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "c7200035-4a49-4b58-942c-16404dcd6a00",
+      "title": "Campaigns of Alexander the Great",
+      "start": -334,
+      "end": -323,
+      "description": "Alexander leads Greek army against the Persian Empire, creating a vast empire stretching to India.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "bcb152e6-221c-4b66-bbc5-0007142f5484",
+      "title": "Mauryan Empire",
+      "start": -326,
+      "end": -185,
+      "description": "Founded by Chandragupta Maurya in India.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "2365002f-17c3-4edc-86d2-d710fd2ffe9d",
+      "title": "Euclid Publishes Elements",
+      "start": -300,
+      "end": null,
+      "description": "Euclid lays out the principles of geometry.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "a3877ce2-4bb2-43b3-819b-a25fc3431aca",
+      "title": "First Punic War",
+      "start": -264,
+      "end": -241,
+      "description": "Fought between Rome and Carthage over claims to Sicily.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "f84127be-2779-439f-91f4-bb3485229ecf",
+      "title": "Second Punic War",
+      "start": -218,
+      "end": -201,
+      "description": "Carthage and Rome fight. Hannibal crosses the Alps.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "2b9b2c1f-34bb-4a1b-920e-ee58ae32243c",
+      "title": "Han Dynasty",
+      "start": -202,
+      "end": 220,
+      "description": "Founded by Liu Bang, the Han consolidates the imperial tradition in China.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "32c119c0-5e8e-404e-a8c2-265270e7b1fd",
+      "title": "Third Punic War",
+      "start": -149,
+      "end": -146,
+      "description": "Rome destroys Carthage.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "14f921a0-4065-45a9-b390-529f95bc15f7",
+      "title": "Julius Caesar",
+      "start": -100,
+      "end": -44,
+      "description": "Roman general and statesman who played a critical role in the events that led to the demise of the Roman Republic and the rise of the Roman Empire.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "b428e12e-27c4-4fd7-bf14-74fb81873b83",
+      "title": "Caesar Augustus (Octavian)",
+      "start": -63,
+      "end": 14,
+      "description": "First Roman Emperor.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "954f2644-142b-4244-8bfd-5e935c04c362",
+      "title": "Life of Jesus",
+      "start": -4,
+      "end": 30,
+      "description": "Central figure of Christianity.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "0f63aa72-80df-45fb-9368-d352928e80f7",
+      "title": "Kushan Empire",
+      "start": 30,
+      "end": 375,
+      "description": "Dynasty in South Asia.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "432cd190-b122-4995-901c-77ffddf0f839",
+      "title": "Teotihuacán Civilization",
+      "start": 200,
+      "end": 650,
+      "description": "Vast urban center in Mexico.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "3884770c-f0a9-421e-8ac0-a7daa0f0d41f",
+      "title": "Maya Classic Period",
+      "start": 250,
+      "end": 900,
+      "description": "Maya civilization reaches its pinnacle.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "cd8cfa6c-6db9-4c7b-bec9-9ea61fa8a414",
+      "title": "Constantine the Great",
+      "start": 306,
+      "end": 337,
+      "description": "Roman Emperor who legalized Christianity and moved the capital to Constantinople.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "86620171-3372-4867-bb94-29056bb39d63",
+      "title": "Gupta Empire",
+      "start": 320,
+      "end": 550,
+      "description": "Golden age of India.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "a421eb57-8e5d-4aa7-88a6-3d5948abe575",
+      "title": "Sack of Rome by Visigoths",
+      "start": 410,
+      "end": null,
+      "description": "Visigoths under Alaric sack Rome.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "2c484230-65c6-4ed7-b348-fb309461d27c",
+      "title": "Fall of Western Roman Empire",
+      "start": 476,
+      "end": null,
+      "description": "Romulus Augustulus is deposed by Odoacer.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "08a5e95a-fe7c-488b-a7b5-acbe228bd55b",
+      "title": "Reign of Justinian",
+      "start": 527,
+      "end": 565,
+      "description": "Byzantine Emperor who codified Roman law and built Hagia Sophia.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "aa3d7f07-a2a2-4e3f-b088-6fb48cd3d8cf",
+      "title": "Sui Dynasty",
+      "start": 581,
+      "end": 618,
+      "description": "Reunifies China.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "98a5d3b5-8e3f-4628-b35a-5d25fc928d9a",
+      "title": "Prophet Muhammad Receives Revelations",
+      "start": 610,
+      "end": 632,
+      "description": "Beginning of Islam.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "24979cb7-a21c-42b9-9e5e-f3e0209f2148",
+      "title": "Tang Dynasty",
+      "start": 618,
+      "end": 907,
+      "description": "Golden age of Chinese arts and culture.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "ecfd460e-244b-4687-9bfe-53bcf9104ef9",
+      "title": "Umayyad Caliphate",
+      "start": 661,
+      "end": 750,
+      "description": "First Muslim dynasty.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6dccae41-608f-461f-91ef-fb0221668f17",
+      "title": "Abbasid Caliphate",
+      "start": 750,
+      "end": 1258,
+      "description": "Golden Age of Islam, capital in Baghdad.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "e387365d-bd7b-4735-8d30-60b302d0a500",
+      "title": "Charlemagne's Reign",
+      "start": 768,
+      "end": 814,
+      "description": "King of Franks and Holy Roman Emperor.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "4744fc01-0577-409b-a09d-7d177e9fe342",
+      "title": "Song Dynasty",
+      "start": 960,
+      "end": 1279,
+      "description": "Technologically advanced Chinese dynasty (gunpowder, compass).",
+      "themeIds": [
+        "t1",
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "d51de829-90ae-44f2-8373-72ceb7b8a08f",
+      "title": "Norman Conquest",
+      "start": 1066,
+      "end": null,
+      "description": "William the Conqueror defeats Harold II at Hastings.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "fc19ef96-3578-461e-abc3-89be3652837a",
+      "title": "First Crusade",
+      "start": 1096,
+      "end": 1099,
+      "description": "Christian capture of Jerusalem.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "354b2c2c-6c8a-4bc2-8ffc-b7dcef300ca3",
+      "title": "Genghis Khan's Reign",
+      "start": 1206,
+      "end": 1227,
+      "description": "Founder of the Mongol Empire.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "4f9afda0-9811-446c-b7db-020b50188a0e",
+      "title": "Magna Carta",
+      "start": 1215,
+      "end": null,
+      "description": "King John of England signs the charter limiting royal power.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "fba8677d-ca0c-492f-9dc3-4deaddeb94db",
+      "title": "Marco Polo's Travels",
+      "start": 1271,
+      "end": 1295,
+      "description": "Venetian merchant travels to China.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "08c4f26d-5834-4b69-9483-8b34cc848cfb",
+      "title": "Ottoman Empire Founded",
+      "start": 1299,
+      "end": 1922,
+      "description": "Osman I founds the empire.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "4f0b87e0-0229-4faf-8479-3858cdcafa26",
+      "title": "Hundred Years' War",
+      "start": 1337,
+      "end": 1453,
+      "description": "Conflict between England and France.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "eb3cd8ea-b06f-4227-9be7-f7148d5cf303",
+      "title": "Black Death",
+      "start": 1347,
+      "end": 1351,
+      "description": "Plague kills a large portion of Europe's population.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "dfbe037f-b0b9-434a-991a-ce90999f5439",
+      "title": "Ming Dynasty",
+      "start": 1368,
+      "end": 1644,
+      "description": "Native Chinese rule restored after Mongols.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "ae54c6d2-1dc9-440a-bb67-e3fb071c761c",
+      "title": "Inca Empire",
+      "start": 1438,
+      "end": 1533,
+      "description": "Expansion under Pachacuti.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6214f507-5c95-4ff7-9172-7385f169772a",
+      "title": "Printing Press Invented",
+      "start": 1450,
+      "end": null,
+      "description": "Gutenberg invents movable type.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "41d7d90f-5fa7-4aa9-9312-e386780af32a",
+      "title": "Fall of Constantinople",
+      "start": 1453,
+      "end": null,
+      "description": "Ottomans capture the Byzantine capital.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "3846411c-bd8d-4067-8323-5886df8e033b",
+      "title": "Columbus Voyage",
+      "start": 1492,
+      "end": null,
+      "description": "Columbus arrives in the Americas.",
+      "themeIds": [
+        "t1",
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "3aaa1b2c-16d0-4f51-9c33-e8f9a4a2677d",
+      "title": "Vasco da Gama Reach India",
+      "start": 1498,
+      "end": null,
+      "description": "Portuguese explorer reaches India by sea.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "20c98f7c-c5e2-410a-a271-cb477a53e10d",
+      "title": "Safavid Dynasty",
+      "start": 1501,
+      "end": 1736,
+      "description": "Shi'i rule established in Persia.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "d6e33fc9-3cdd-49d2-85a6-8a25b46970ca",
+      "title": "Michelangelo Sistine Chapel",
+      "start": 1508,
+      "end": 1512,
+      "description": "Painting of the ceiling.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "2dbd7680-d492-4945-b01b-996396c94553",
+      "title": "Protestant Reformation Begins",
+      "start": 1517,
+      "end": 1648,
+      "description": "Martin Luther posts 95 Theses.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "740ada21-eef3-408a-8c31-94672932b655",
+      "title": "Magellan Circumnavigation",
+      "start": 1519,
+      "end": 1522,
+      "description": "First voyage around the world.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "11dc912c-3308-47bc-b2da-045f45f66a52",
+      "title": "Mughal Empire",
+      "start": 1526,
+      "end": 1857,
+      "description": "Founded by Babur in India.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "8d3dc499-b402-4616-a249-5f5597e0c756",
+      "title": "Copernicus Heliocentrism",
+      "start": 1543,
+      "end": null,
+      "description": "Publication of De revolutionibus.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "3022e857-4d43-49fa-9e6c-41da3447fb77",
+      "title": "Council of Trent",
+      "start": 1545,
+      "end": 1563,
+      "description": "Catholic Counter-Reformation.",
+      "themeIds": [
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "daf1edb1-b8e4-41ae-a537-4ec4c98e938a",
+      "title": "Elizabeth I Reign",
+      "start": 1558,
+      "end": 1603,
+      "description": "Elizabethan Era in England.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "43f9128f-96d1-4b7f-8446-25ac684035ed",
+      "title": "Spanish Armada",
+      "start": 1588,
+      "end": null,
+      "description": "Defeat of the Spanish fleet by England.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "c73714d0-e7a3-481a-83a2-6119dc36de12",
+      "title": "Tokugawa Shogunate",
+      "start": 1603,
+      "end": 1868,
+      "description": "Period of peace and isolation in Japan.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "4e5f15fd-35fb-47f5-a3ab-501089464840",
+      "title": "Thirty Years' War",
+      "start": 1618,
+      "end": 1648,
+      "description": "Religious war in Europe.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "b734c392-c101-4abd-847f-6b2ac8c4a215",
+      "title": "Mayflower Arrives",
+      "start": 1620,
+      "end": null,
+      "description": "Pilgrims land at Plymouth.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "0b8e4061-4ebf-4a36-9da6-e001cc3727ff",
+      "title": "English Civil War",
+      "start": 1642,
+      "end": 1651,
+      "description": "Conflict between Royalists and Parliamentarians.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "afb01726-d848-49be-bec0-b1452fb3c2d0",
+      "title": "Qing Dynasty",
+      "start": 1644,
+      "end": 1912,
+      "description": "Manchu rule in China.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "d2a0da24-6e4e-4f96-b010-b1507467ce00",
+      "title": "Treaty of Westphalia",
+      "start": 1648,
+      "end": null,
+      "description": "Ends Thirty Years' War.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "4e5ba271-d8b0-44b7-8b06-19a90688dbbe",
+      "title": "Isaac Newton Principia",
+      "start": 1687,
+      "end": null,
+      "description": "Publication of Principia Mathematica.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "3ce14f0a-8951-46a9-9fc3-4e8db6acc076",
+      "title": "Glorious Revolution",
+      "start": 1688,
+      "end": null,
+      "description": "Overthrow of James II in England.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "40c1c647-88ee-47aa-af1c-d3803422988d",
+      "title": "Peter the Great Reign",
+      "start": 1682,
+      "end": 1725,
+      "description": "Westernization of Russia.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "5f648a83-aa0b-4d4e-a963-45ebdde668f2",
+      "title": "Great Northern War",
+      "start": 1700,
+      "end": 1721,
+      "description": "Russia vs Sweden.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6d10bd2d-e0a8-4523-971f-d03fb17f19a9",
+      "title": "War of Spanish Succession",
+      "start": 1701,
+      "end": 1714,
+      "description": "Major European conflict.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "1801f8c9-8bbc-450e-8b9a-951c5dfe32f7",
+      "title": "War of Austrian Succession",
+      "start": 1740,
+      "end": 1748,
+      "description": "Conflict involving most European powers.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "4f41a266-a042-4fe8-964c-6b7fd73dedaf",
+      "title": "Seven Years' War",
+      "start": 1756,
+      "end": 1763,
+      "description": "Global conflict involving Europe, Americas, and Asia.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "5a19b792-5e4e-4ee0-b86d-2420df32a51f",
+      "title": "James Watt Steam Engine",
+      "start": 1776,
+      "end": null,
+      "description": "Improved steam engine patent.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "2263b6cf-eef6-4a4d-8389-77093fc78123",
+      "title": "American Declaration of Independence",
+      "start": 1776,
+      "end": null,
+      "description": "US declares independence from Britain.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "94bbf9e9-7b06-46e8-a0f6-4200d8b9ea76",
+      "title": "French Revolution",
+      "start": 1789,
+      "end": 1799,
+      "description": "Overthrow of the French monarchy.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "3c555756-911b-4e8d-b881-3d08524a6c4d",
+      "title": "Napoleonic Wars",
+      "start": 1803,
+      "end": 1815,
+      "description": "Series of wars led by Napoleon.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "8a540041-1277-4a66-9590-346c05c78c28",
+      "title": "Lewis and Clark Expedition",
+      "start": 1804,
+      "end": 1806,
+      "description": "Exploration of the American West.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "3d1bd455-c63e-47b3-bfc2-5829db840bbe",
+      "title": "Congress of Vienna",
+      "start": 1814,
+      "end": 1815,
+      "description": "Settlement of Europe after Napoleon.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "943f2809-b580-4f0a-9242-1581ca924c3c",
+      "title": "Bolivar's Campaigns",
+      "start": 1813,
+      "end": 1824,
+      "description": "Liberation of South America from Spain.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "487cf538-6f7d-4279-aef8-6e8436d21eb5",
+      "title": "Greek War of Independence",
+      "start": 1821,
+      "end": 1832,
+      "description": "Greece wins independence from Ottomans.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "47666a71-68f4-46e5-ac0b-a3c0dcece435",
+      "title": "First Opium War",
+      "start": 1839,
+      "end": 1842,
+      "description": "Britain vs China.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "faab71f1-1a56-46a2-8e37-3d322052a6dd",
+      "title": "Mexican-American War",
+      "start": 1846,
+      "end": 1848,
+      "description": "Conflict over Texas and western territories.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "5d282f76-a446-4bd3-899e-1229934b9cc9",
+      "title": "Revolutions of 1848",
+      "start": 1848,
+      "end": 1849,
+      "description": "Series of political upheavals in Europe.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "321233d2-69fa-4aff-a1f0-09fb284b85f4",
+      "title": "Taiping Rebellion",
+      "start": 1850,
+      "end": 1864,
+      "description": "Massive civil war in China.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "bbd7fda5-6b5f-4c7d-94ea-a54b825264e0",
+      "title": "Origin of Species",
+      "start": 1859,
+      "end": null,
+      "description": "Darwin publishes theory of evolution.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "e00046b9-1f75-43ab-a13b-cf708a7d8518",
+      "title": "American Civil War",
+      "start": 1861,
+      "end": 1865,
+      "description": "Conflict between North and South US.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "8869b16c-9cc4-485d-8c42-133ebfa022f4",
+      "title": "Meiji Restoration",
+      "start": 1868,
+      "end": 1912,
+      "description": "Modernization of Japan.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6894848c-d295-4783-9f33-47699d2820b3",
+      "title": "Suez Canal Opens",
+      "start": 1869,
+      "end": null,
+      "description": "Canal linking Mediterranean and Red Sea.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "526520c0-1f61-4c5b-aaa8-2edb1219943a",
+      "title": "Unification of Germany",
+      "start": 1871,
+      "end": null,
+      "description": "German Empire proclaimed.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "c8b3cebf-1008-4e71-b1ff-a830cd7f4c64",
+      "title": "Electric Light",
+      "start": 1879,
+      "end": null,
+      "description": "Edison invents practical lightbulb.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "379716a1-ba8d-4f8c-a8d9-57b1ef2a4f9d",
+      "title": "Spanish-American War",
+      "start": 1898,
+      "end": null,
+      "description": "Conflict over Cuba and Philippines.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "230c062f-e93d-497d-bec2-93a49007ed52",
+      "title": "Boer War",
+      "start": 1899,
+      "end": 1902,
+      "description": "Britain vs Boer republics in South Africa.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "e2cc0d47-01e4-48dc-89ec-c4dd146c5023",
+      "title": "Wright Brothers Flight",
+      "start": 1903,
+      "end": null,
+      "description": "First powered flight.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "bf1228ea-69cc-4a45-ba85-c6fc7b545307",
+      "title": "Einstein's Relativity",
+      "start": 1905,
+      "end": null,
+      "description": "Publication of Special Relativity.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "ea6c6d69-6b54-4395-a44f-1ccb50098313",
+      "title": "Russo-Japanese War",
+      "start": 1904,
+      "end": 1905,
+      "description": "Japan defeats Russia.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "5c235f2e-393d-4938-9279-37a68fe5cce7",
+      "title": "Chinese Revolution",
+      "start": 1911,
+      "end": 1912,
+      "description": "Overthrow of Qing Dynasty.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "552c2ca8-7ca7-4e2b-abcf-d8d9c45a7ce0",
+      "title": "World War I",
+      "start": 1914,
+      "end": 1918,
+      "description": "Global conflict.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "963a15be-4527-40e4-b48e-465408d4b997",
+      "title": "Russian Revolution",
+      "start": 1917,
+      "end": null,
+      "description": "Bolsheviks seize power.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "284dcb00-d0c1-435a-bbcb-816aef1e4a43",
+      "title": "Great Depression",
+      "start": 1929,
+      "end": 1939,
+      "description": "Global economic downturn.",
+      "themeIds": [
+        "t1",
+        "t3"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "665442d0-3c6f-4dcf-bf05-99c1bcff012f",
+      "title": "Hitler Becomes Chancellor",
+      "start": 1933,
+      "end": 1945,
+      "description": "Nazi rule in Germany.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "5929c947-d9ab-471a-a898-ce971dbfe5c2",
+      "title": "World War II",
+      "start": 1939,
+      "end": 1945,
+      "description": "Global conflict against Axis powers.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "34854416-e9be-47d8-a2e6-516398753a46",
+      "title": "Indian Independence",
+      "start": 1947,
+      "end": null,
+      "description": "India and Pakistan gain independence.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "002a677a-5666-49a1-bdaf-a97e0601c8dd",
+      "title": "Establishment of Israel",
+      "start": 1948,
+      "end": null,
+      "description": "State of Israel declared.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "9d63f211-b9d9-43c8-b4f3-b797962b6139",
+      "title": "Apartheid Begins",
+      "start": 1948,
+      "end": 1994,
+      "description": "System of racial segregation in South Africa.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "2083794f-71d5-4226-9d18-6f8e97e2ecaa",
+      "title": "Chinese Communist Revolution",
+      "start": 1949,
+      "end": null,
+      "description": "PRC established.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "b133d734-d77e-4e4c-a178-f921ccf37400",
+      "title": "Korean War",
+      "start": 1950,
+      "end": 1953,
+      "description": "Conflict between North and South Korea.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "16e3ea6f-a27e-469b-83d6-f16e4e9617aa",
+      "title": "DNA Structure Discovered",
+      "start": 1953,
+      "end": null,
+      "description": "Watson and Crick describe the double helix.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6362f846-8706-4a3e-87e0-3c4fe1697ab2",
+      "title": "Sputnik Launched",
+      "start": 1957,
+      "end": null,
+      "description": "First artificial satellite.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "62042ff1-de30-4190-a930-3e220ebec696",
+      "title": "Vietnam War",
+      "start": 1955,
+      "end": 1975,
+      "description": "Conflict in Vietnam, Laos, and Cambodia.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6bb51694-76ff-4dba-b40e-3f71cf36d316",
+      "title": "Cuban Missile Crisis",
+      "start": 1962,
+      "end": null,
+      "description": "Confrontation between US and USSR.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "ce44f6d4-fb90-40a7-9ba1-e47824cc03bf",
+      "title": "Apollo 11 Moon Landing",
+      "start": 1969,
+      "end": null,
+      "description": "Humans land on the Moon.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "fdf8afa4-45ab-4f5a-8a08-7d0f39afe67f",
+      "title": "Iranian Revolution",
+      "start": 1979,
+      "end": null,
+      "description": "Overthrow of the Shah.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "be988db2-f0e2-4381-aa7b-19faf79ccaf1",
+      "title": "Fall of Berlin Wall",
+      "start": 1989,
+      "end": null,
+      "description": "Symbolic end of Cold War division.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "7f68cc29-1f3d-4862-9399-86c49c19b848",
+      "title": "Dissolution of USSR",
+      "start": 1991,
+      "end": null,
+      "description": "End of the Soviet Union.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "06766689-2a42-44c1-869f-6e7607d57616",
+      "title": "End of Apartheid",
+      "start": 1994,
+      "end": null,
+      "description": "Nelson Mandela elected president.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "675b4886-4b23-4cd2-b6f5-df3c849cbac8",
+      "title": "September 11 Attacks",
+      "start": 2001,
+      "end": null,
+      "description": "Terrorist attacks on US.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "232bffc3-06ad-44b9-92d1-d90e600e4392",
+      "title": "Iraq War",
+      "start": 2003,
+      "end": 2011,
+      "description": "US-led invasion of Iraq.",
+      "themeIds": [
+        "t1"
+      ],
+      "images": [],
+      "videoUrl": ""
+    }
+  ],
+  "themes": [
+    {
+      "id": "t1",
+      "name": "Political",
+      "color": "#FF6B6B"
+    },
+    {
+      "id": "t2",
+      "name": "Scientific",
+      "color": "#4ECDC4"
+    },
+    {
+      "id": "t3",
+      "name": "Cultural",
+      "color": "#BB8FCE"
+    }
+  ],
+  "settings": {
+    "zoom": 1.2525255523718855,
+    "offset": 3301.164423489486,
+    "isDarkMode": true
+  }
+}
